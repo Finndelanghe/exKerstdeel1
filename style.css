@@ -196,9 +196,7 @@ ul, ol {
 .update-datum {
   text-align: right;
   margin-top: 10px;
-  margin-bottom: 0;
-  margin-left: 0;
-  margin-right: 0;
+ 
 }
 
 /* Voettekst */
@@ -211,8 +209,6 @@ ul, ol {
   padding-left: 15px;
   padding-right: 15px;
   margin-top: 30px;
-  margin-bottom: 0;
-  margin-left: 0;
-  margin-right: 0;
+ 
 }
 
