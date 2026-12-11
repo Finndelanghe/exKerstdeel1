@@ -1,71 +1,238 @@
 body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #eee;
+  font-family: sans-serif;
+  background-color: #eef2f5;
+  color: #1f2933;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
 }
 
-nav {
-  background: #1b2838;
-  padding: 12px;
+/* Navigatiebalk */
+.nav-balk {
+  background-color: #0f1c2e;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 20px;
+  padding-right: 20px;
   text-align: center;
 }
 
-nav a {
-  color: white;
+.nav-balk a {
+  color: #ffffff;
   text-decoration: none;
-  margin: 0 15px;
   font-weight: bold;
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 18px;
+  margin-right: 18px;
 }
 
-header {
-  background: #14366d;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
-}
-
-header h1 {
-  color: #4cc9f0;
-  margin: 0 0 8px 0;
-}
-
-.kaart {
-  background: white;
-  max-width: 850px;
-  margin: 25px auto;
-  padding: 20px;
-}
-
-.melding {
-  background: #ffd400;
-  padding: 10px;
-  font-weight: bold;
-  margin-bottom: 20px;
-}
-
-.kolommen {
-  display: flex;
-  gap: 25px;
-}
-
-.links {
-  flex: 2;
-}
-
-.rechts {
-  flex: 1;
-  text-align: center;
-}
-
-.rechts img {
+/* Banner met banner.jpg en tekst erop */
+.banner-blok {
   width: 100%;
-  max-width: 260px;
+  background-color: #0b1936;
+  background-image: url("banner.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 55px;
+  padding-bottom: 55px;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
-footer {
-  background: #1b2838;
-  color: white;
+.banner-blok h1 {
+  font-family: serif;
+  font-size: 38px;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-top: 0;
+  margin-bottom: 10px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.banner-blok p {
+  font-style: italic;
+  font-size: 18px;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Hoofdinhoud (80% breedte en gecentreerd) */
+.hoofdinhoud {
+  width: 80%;
+  background-color: #ffffff;
+  color: #1f2933;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d9e2ec;
+  margin-top: 28px;
+  margin-bottom: 28px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 25px;
+  padding-bottom: 25px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+/* Gele melding op index.html */
+.waarschuwing-balk {
+  background-color: #facc15;
+  color: #111827;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 16px;
+  padding-right: 16px;
+  margin-top: 0;
+  margin-bottom: 24px;
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+/* Floats voor 2 kolommen op index.html */
+.kolom-links {
+  float: left;
+  width: 62%;
+}
+
+.kolom-rechts {
+  float: right;
+  width: 34%;
+  text-align: right;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+h2 {
+  font-family: serif;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+hr {
+  border-width: 1px;
+  border-style: solid;
+  border-color: #cbd5e1;
+  margin-top: 18px;
+  margin-bottom: 18px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+ul, ol {
+  margin-top: 6px;
+  margin-bottom: 16px;
+  margin-left: 22px;
+  margin-right: 0;
+}
+
+.poster-img {
+  border-width: 3px;
+  border-style: solid;
+  border-color: #1e3a8a;
+}
+
+.prijs-tekst {
+  text-align: right;
+  font-style: italic;
+  margin-top: 8px;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Titel en tabel op programma.html */
+.pagina-titel {
+  font-family: serif;
+  font-weight: bold;
+  color: #1e3a8a;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 10px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.schema-tabel {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 18px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.schema-tabel th {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  text-align: left;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 14px;
+  padding-right: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #94a3b8;
+}
+
+.schema-tabel td {
+  background-color: #ffffff;
+  color: #1f2933;
+  text-align: left;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  padding-left: 14px;
+  padding-right: 14px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #cbd5e1;
+}
+
+.update-datum {
+  text-align: right;
+  margin-top: 10px;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Voettekst */
+.voettekst {
+  background-color: #0f1c2e;
+  color: #ffffff;
   text-align: center;
-  padding: 18px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 15px;
+  padding-right: 15px;
   margin-top: 30px;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.voettekst p {
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 0;
+  margin-right: 0;
 }
