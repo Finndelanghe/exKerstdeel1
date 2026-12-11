@@ -1,1 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eee;
+}
 
+nav {
+  background: #1b2838;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+header {
+  background: #14366d;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  color: #4cc9f0;
+  margin: 0 0 8px 0;
+}
+
+.kaart {
+  background: white;
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+.melding {
+  background: #ffd400;
+  padding: 10px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.kolommen {
+  display: flex;
+  gap: 25px;
+}
+
+.links {
+  flex: 2;
+}
+
+.rechts {
+  flex: 1;
+  text-align: center;
+}
+
+.rechts img {
+  width: 100%;
+  max-width: 260px;
+}
+
+footer {
+  background: #1b2838;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 30px;
+}
