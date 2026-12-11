@@ -86,8 +86,7 @@ body {
   padding-right: 16px;
   margin-top: 0;
   margin-bottom: 24px;
-  margin-left: 0;
-  margin-right: 0;
+ 
   text-align: left;
 }
 
@@ -110,8 +109,7 @@ h2 {
   color: #1e3a8a;
   margin-top: 18px;
   margin-bottom: 8px;
-  margin-left: 0;
-  margin-right: 0;
+ 
 }
 
 hr {
@@ -120,15 +118,14 @@ hr {
   border-color: #cbd5e1;
   margin-top: 18px;
   margin-bottom: 18px;
-  margin-left: 0;
-  margin-right: 0;
+ 
 }
 
 ul, ol {
   margin-top: 6px;
   margin-bottom: 16px;
   margin-left: 22px;
-  margin-right: 0;
+ 
 }
 
 .poster-img {
