@@ -2,95 +2,70 @@ body {
   font-family: sans-serif;
   background-color: #eef2f5;
   color: #1f2933;
-  
+  margin: 0;
   text-align: left;
 }
 
-/* Navigatiebalk */
-.nav-balk {
+.nav-balk,
+.voettekst {
   background-color: #0f1c2e;
-  padding-top: 14px;
-  padding-bottom: 14px;
-  padding-left: 20px;
-  padding-right: 20px;
+  color: #ffffff;
   text-align: center;
+  padding: 16px;
 }
 
 .nav-balk a {
   color: #ffffff;
   text-decoration: none;
   font-weight: bold;
-  font-size: 16px;
-  
-  margin-left: 18px;
-  margin-right: 18px;
+  margin-left: 15px;
+  margin-right: 15px;
 }
 
-/* Banner met banner.jpg en tekst erop */
 .banner-blok {
-  width: 100%;
   background-color: #0b1936;
   background-image: url("banner.jpg");
   background-repeat: no-repeat;
-  background-position: center;
   background-size: cover;
   color: #ffffff;
   text-align: center;
   padding-top: 55px;
   padding-bottom: 55px;
-  padding-left: 20px;
-  padding-right: 20px;
 }
 
-.banner-blok h1 {
+.banner-blok h1,
+.pagina-titel,
+h2 {
   font-family: serif;
-  font-size: 38px;
   font-weight: bold;
-  color: #1d4ed8;
-  margin-bottom: 10px;
- 
+  color: #1e3a8a;
 }
 
 .banner-blok p {
   font-style: italic;
-  font-size: 18px;
   color: #ffffff;
-
 }
 
-/* Hoofdinhoud (80% breedte en gecentreerd) */
 .hoofdinhoud {
   width: 80%;
   background-color: #ffffff;
-  color: #1f2933;
   border-width: 1px;
   border-style: solid;
   border-color: #d9e2ec;
-  margin-top: 28px;
-  margin-bottom: 28px;
+  margin-top: 25px;
+  margin-bottom: 25px;
   margin-left: auto;
   margin-right: auto;
-  padding-top: 25px;
-  padding-bottom: 25px;
-  padding-left: 30px;
-  padding-right: 30px;
+  padding: 25px;
 }
 
-/* Gele melding op index.html */
 .waarschuwing-balk {
   background-color: #facc15;
   color: #111827;
-  padding-top: 12px;
-  padding-bottom: 12px;
-  padding-left: 16px;
-  padding-right: 16px;
-  margin-top: 0;
-  margin-bottom: 24px;
- 
-  text-align: left;
+  padding: 12px;
+  margin-bottom: 20px;
 }
 
-/* Floats voor 2 kolommen op index.html */
 .kolom-links {
   float: left;
   width: 62%;
@@ -102,30 +77,10 @@ body {
   text-align: right;
 }
 
-
-h2 {
-  font-family: serif;
-  font-weight: bold;
-  color: #1e3a8a;
-  margin-top: 18px;
-  margin-bottom: 8px;
- 
-}
-
-hr {
-  border-width: 1px;
-  border-style: solid;
-  border-color: #cbd5e1;
-  margin-top: 18px;
-  margin-bottom: 18px;
- 
-}
-
-ul, ol {
-  margin-top: 6px;
-  margin-bottom: 16px;
-  margin-left: 22px;
- 
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
 }
 
 .poster-img {
@@ -134,44 +89,24 @@ ul, ol {
   border-color: #1e3a8a;
 }
 
-.prijs-tekst {
+.prijs-tekst,
+.update-datum {
   text-align: right;
   font-style: italic;
-  margin-top: 8px;
-  margin-bottom: 0;
-  margin-left: 0;
-  margin-right: 0;
-}
-
-/* Titel en tabel op programma.html */
-.pagina-titel {
-  font-family: serif;
-  font-weight: bold;
-  color: #1e3a8a;
-  font-size: 32px;
-  margin-top: 0;
-  margin-bottom: 10px;
-  margin-left: 0;
-  margin-right: 0;
 }
 
 .schema-tabel {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 20px;
-  margin-bottom: 18px;
-  margin-left: 0;
-  margin-right: 0;
+  margin-top: 15px;
+  margin-bottom: 15px;
 }
 
 .schema-tabel th {
   background-color: #1e3a8a;
   color: #ffffff;
   text-align: left;
-  padding-top: 12px;
-  padding-bottom: 12px;
-  padding-left: 14px;
-  padding-right: 14px;
+  padding: 12px;
   border-width: 1px;
   border-style: solid;
   border-color: #94a3b8;
@@ -181,31 +116,12 @@ ul, ol {
   background-color: #ffffff;
   color: #1f2933;
   text-align: left;
-  padding-top: 11px;
-  padding-bottom: 11px;
-  padding-left: 14px;
-  padding-right: 14px;
+  padding: 10px;
   border-width: 1px;
   border-style: solid;
   border-color: #cbd5e1;
 }
 
-.update-datum {
-  text-align: right;
-  margin-top: 10px;
- 
-}
-
-/* Voettekst */
 .voettekst {
-  background-color: #0f1c2e;
-  color: #ffffff;
-  text-align: center;
-  padding-top: 20px;
-  padding-bottom: 20px;
-  padding-left: 15px;
-  padding-right: 15px;
   margin-top: 30px;
- 
 }
-
